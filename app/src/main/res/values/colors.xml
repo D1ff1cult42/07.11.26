@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Палитра «пергамент и бордо» -->
+    <color name="ink_burgundy">#FF7B2D26</color>
+    <color name="ink_on_burgundy">#FFFFFFFF</color>
+    <color name="rose_paper">#FFFFDAD4</color>
+    <color name="ink_dark_burgundy">#FF410001</color>
+    <color name="clay">#FF775651</color>
+    <color name="clay_light">#FFF8E1DC</color>
+    <color name="clay_dark">#FF2C1512</color>
+    <color name="olive">#FF6B5E2F</color>
+    <color name="olive_light">#FFF4E2A8</color>
+    <color name="olive_dark">#FF221B00</color>
+    <color name="parchment">#FFFFF8F0</color>
+    <color name="ink_brown">#FF231917</color>
+    <color name="paper_shadow">#FFF5DDDA</color>
+    <color name="ink_faded">#FF534341</color>
+    <color name="pencil">#FF857371</color>
+
+    <color name="night_rose">#FFFFB4A8</color>
+    <color name="night_on_rose">#FF690100</color>
+    <color name="night_burgundy">#FF5E1712</color>
+    <color name="night_clay">#FFE7BDB6</color>
+    <color name="night_clay_container">#FF5D3F3B</color>
+    <color name="night_olive">#FFD7C68E</color>
+    <color name="night_olive_container">#FF524619</color>
+    <color name="night_ink">#FF1A1110</color>
+    <color name="night_paper">#FFF1DFDC</color>
+    <color name="night_shadow">#FF534341</color>
+    <color name="night_faded">#FFD8C2BE</color>
+    <color name="night_pencil">#FFA08C89</color>
+</resources>

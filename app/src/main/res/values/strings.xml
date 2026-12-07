@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">42bratuha</string>
+
+    <string name="glyph_shelf">📚</string>
+    <string name="glyph_cover">📷</string>
+    <string name="glyph_manuscript">📜</string>
+
+    <string name="home_heading">Читательский дневник</string>
+    <string name="home_subheading">Книги, цитаты, обложки и рукописи — всё в одном месте</string>
+    <string name="tile_shelf_title">Моя полка</string>
+    <string name="tile_shelf_caption">Книги, любимые цитаты и жанры</string>
+    <string name="tile_cover_title">Обложка</string>
+    <string name="tile_cover_caption">Сфотографировать книгу камерой</string>
+    <string name="tile_manuscript_title">Рукопись</string>
+    <string name="tile_manuscript_caption">Прикрепить файл с устройства</string>
+
+    <string name="manuscript_label">Прикреплённый файл</string>
+    <string name="manuscript_empty">пока ничего</string>
+    <string name="manuscript_attach">Выбрать рукопись</string>
+    <string name="manuscript_unnamed">Имя файла узнать не получилось</string>
+    <string name="manuscript_no_picker">Не найдено приложение для выбора файлов</string>
+
+    <string name="cover_shoot">Снять обложку</string>
+    <string name="cover_placeholder">Здесь появится\nфото обложки</string>
+    <string name="cover_description">Снимок обложки</string>
+    <string name="cover_no_camera">Не найдено приложение камеры</string>
+
+    <string name="shelf_empty">Полка пуста.\nДобавьте первую книгу.</string>
+    <string name="shelf_quotes_label">Цитаты</string>
+    <string name="shelf_genres_label">Жанры</string>
+    <string name="shelf_no_quotes">—</string>
+    <string name="shelf_no_genres">—</string>
+    <string name="shelf_quote_format">«%1$s»</string>
+
+    <string name="book_new">Новая книга</string>
+    <string name="book_hint">Название</string>
+    <string name="quote_add">Цитата</string>
+    <string name="quote_new">Новая цитата</string>
+    <string name="quote_hint">Текст цитаты</string>
+    <string name="genre_add">Жанр</string>
+    <string name="genre_pick">Выберите жанр</string>
+    <string name="genre_new">Новый жанр</string>
+    <string name="genre_hint">Название жанра</string>
+    <string name="genre_all_used">Все существующие жанры уже у этой книги</string>
+
+    <string name="action_save">Готово</string>
+    <string name="error_blank">Поле не может быть пустым</string>
+</resources>

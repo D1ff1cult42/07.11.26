@@ -1,0 +1,21 @@
+<resources>
+    <style name="Base.Theme.ReadingJournal" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/night_rose</item>
+        <item name="colorOnPrimary">@color/night_on_rose</item>
+        <item name="colorPrimaryContainer">@color/night_burgundy</item>
+        <item name="colorOnPrimaryContainer">@color/rose_paper</item>
+        <item name="colorSecondary">@color/night_clay</item>
+        <item name="colorSecondaryContainer">@color/night_clay_container</item>
+        <item name="colorOnSecondaryContainer">@color/clay_light</item>
+        <item name="colorTertiary">@color/night_olive</item>
+        <item name="colorTertiaryContainer">@color/night_olive_container</item>
+        <item name="colorOnTertiaryContainer">@color/olive_light</item>
+        <item name="android:colorBackground">@color/night_ink</item>
+        <item name="colorSurface">@color/night_ink</item>
+        <item name="colorOnSurface">@color/night_paper</item>
+        <item name="colorSurfaceVariant">@color/night_shadow</item>
+        <item name="colorOnSurfaceVariant">@color/night_faded</item>
+        <item name="colorOutline">@color/night_pencil</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

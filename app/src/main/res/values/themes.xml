@@ -1,0 +1,92 @@
+<resources>
+    <style name="Base.Theme.ReadingJournal" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ink_burgundy</item>
+        <item name="colorOnPrimary">@color/ink_on_burgundy</item>
+        <item name="colorPrimaryContainer">@color/rose_paper</item>
+        <item name="colorOnPrimaryContainer">@color/ink_dark_burgundy</item>
+        <item name="colorSecondary">@color/clay</item>
+        <item name="colorSecondaryContainer">@color/clay_light</item>
+        <item name="colorOnSecondaryContainer">@color/clay_dark</item>
+        <item name="colorTertiary">@color/olive</item>
+        <item name="colorTertiaryContainer">@color/olive_light</item>
+        <item name="colorOnTertiaryContainer">@color/olive_dark</item>
+        <item name="android:colorBackground">@color/parchment</item>
+        <item name="colorSurface">@color/parchment</item>
+        <item name="colorOnSurface">@color/ink_brown</item>
+        <item name="colorSurfaceVariant">@color/paper_shadow</item>
+        <item name="colorOnSurfaceVariant">@color/ink_faded</item>
+        <item name="colorOutline">@color/pencil</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.ReadingJournal" parent="Base.Theme.ReadingJournal" />
+
+    <!-- Компоненты -->
+    <style name="Journal.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">?attr/actionBarSize</item>
+        <item name="navigationIcon">?attr/homeAsUpIndicator</item>
+        <item name="titleTextAppearance">@style/Journal.ToolbarTitle</item>
+    </style>
+
+    <style name="Journal.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">serif</item>
+    </style>
+
+    <style name="Journal.Tile" parent="Widget.Material3.CardView.Filled">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">14dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="cardCornerRadius">20dp</item>
+    </style>
+
+    <style name="Journal.TileBody" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:padding">20dp</item>
+    </style>
+
+    <style name="Journal.TileGlyph" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginEnd">18dp</item>
+        <item name="android:textSize">40sp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="Journal.TileTexts" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="Journal.TileTitle" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleLarge</item>
+    </style>
+
+    <style name="Journal.TileCaption" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+    </style>
+
+    <style name="Journal.SectionLabel" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelSmall</item>
+        <item name="android:textColor">?attr/colorOutline</item>
+    </style>
+</resources>
